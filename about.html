@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Projject1</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script defer src="js/controller.js"></script>
+  </head>
+  <body>
+    <div class="header">
+      <div class="header-links">
+        <ul>
+          <li>
+            <span
+              ><?xml version="1.0"?><svg
+                height="48"
+                viewBox="0 0 48 48"
+                width="48"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M24 4c-7.73 0-14 6.27-14 14 0 10.5 14 26 14 26s14-15.5 14-26c0-7.73-6.27-14-14-14zm0 19c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5z"
+                />
+                <path d="M0 0h48v48h-48z" fill="none" /></svg></span
+            >855 road, broklyn street, new york
+          </li>
+          <li>
+            <span
+              ><?xml version="1.0"?><svg
+                height="48"
+                viewBox="0 0 48 48"
+                width="48"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M24 4c-7.73 0-14 6.27-14 14 0 10.5 14 26 14 26s14-15.5 14-26c0-7.73-6.27-14-14-14zm0 19c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5z"
+                />
+                <path d="M0 0h48v48h-48z" fill="none" /></svg></span
+            >888 999 0000
+          </li>
+        </ul>
+      </div>
+      <header class="header-menu">
+        <div class="nav">
+          <div class="logo">
+            <img src="images/logo-light.png" alt="logo" />
+          </div>
+          <div class="menu-links">
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="services.html">Services</a></li>
+              <li><a href="portfolio.html">Portfolio</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+          <div class="header-btn">
+            <div class="search">
+              <?xml version="1.0"?><svg
+                height="512"
+                viewBox="0 0 512 512"
+                width="512"
+                --
+              >
+                xmlns="http://www.w3.org/2000/svg" >
+                <title />
+                <path
+                  d="M456.69,421.39,362.6,327.3a173.81,173.81,0,0,0,34.84-104.58C397.44,126.38,319.06,48,222.72,48S48,126.38,48,222.72s78.38,174.72,174.72,174.72A173.81,173.81,0,0,0,327.3,362.6l94.09,94.09a25,25,0,0,0,35.3-35.3ZM97.92,222.72a124.8,124.8,0,1,1,124.8,124.8A124.95,124.95,0,0,1,97.92,222.72Z"
+                />
+              </svg>
+              <hr />
+              <?xml version="1.0"?><svg
+                class="menu-icon"
+                fill="none"
+                height="24"
+                viewBox="0 0 24 24"
+                width="24"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M22 18.0048C22 18.5544 21.5544 19 21.0048 19H12.9952C12.4456 19 12 18.5544 12 18.0048C12 17.4552 12.4456 17.0096 12.9952 17.0096H21.0048C21.5544 17.0096 22 17.4552 22 18.0048Z"
+                  fill="currentColor"
+                />
+                <path
+                  d="M22 12.0002C22 12.5499 21.5544 12.9954 21.0048 12.9954H2.99519C2.44556 12.9954 2 12.5499 2 12.0002C2 11.4506 2.44556 11.0051 2.99519 11.0051H21.0048C21.5544 11.0051 22 11.4506 22 12.0002Z"
+                  fill="currentColor"
+                />
+                <path
+                  d="M21.0048 6.99039C21.5544 6.99039 22 6.54482 22 5.99519C22 5.44556 21.5544 5 21.0048 5H8.99519C8.44556 5 8 5.44556 8 5.99519C8 6.54482 8.44556 6.99039 8.99519 6.99039H21.0048Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            <button class="blue-btn">Get Started Now</button>
+          </div>
+        </div>
+      </header>
+      <div class="overlay hidden"></div>
+      <div class="menu-bar hidden">
+        <img
+          class="cross-icon"
+          src="images/9104213_close_cross_remove_delete_icon.png"
+          alt=""
+        />
+        <img src="images/logo-dark.png" alt="" />
+        <p>
+          We understand the importance of approaching each work integrally and
+          believe in the power of simple.
+        </p>
+        <div class="menu-icon-text">
+          <div class="icon-text">
+            <img src="images/map.png" alt="" />
+            <div class="text-hr">
+              <h5>380 St Kilda Road,</h5>
+              <h6>Melbourne, Australia</h6>
+            </div>
+          </div>
+          <div class="icon-text">
+            <img src="images/call.png" alt="" />
+            <div class="text-hr">
+              <h5>Call Us: (210) 123-451</h5>
+              <h6>(Sat - Thursday)</h6>
+            </div>
+          </div>
+          <div class="icon-text">
+            <img src="images/map.png" alt="" />
+            <div class="text-hr">
+              <h5>Monday - Friday</h5>
+              <h6>(10am - 05 pm)</h6>
+            </div>
+          </div>
+        </div>
+        <a href="contact.html">
+          <button class="blue-btn">
+            <img src="images/send.png" alt="" /><span>Contact Us</span>
+          </button>
+        </a>
+      </div>
+    </div>
+    <div class="same--all-banner main">
+      <div class="banner">
+        <div class="banner-inner">
+          <h2>About Us</h2>
+          <h5>
+            <a href="index.html">Home</a> - <a href="about.html">About Us</a>
+          </h5>
+        </div>
+      </div>
+      <div class="section-3 inner-wrapper">
+        <div class="section-3_left">
+          <h4 class="blue-h4">Consultio Fintech</h4>
+          <h2>We Help total fintech solutions with experts</h2>
+          <p class="dark-p">
+            On the other hand we denounce with righteous indignation and dislike
+            men who are so beguiled and demoralized bite the finan charms of
+            pleasure of the moment so blinded to desire.
+          </p>
+          <div class="small-icon-boxes">
+            <div class="small-icon-inner">
+              <img
+                src="https://img.icons8.com/?size=100&id=GT8pSEYAV9oa&format=png&color=037a7b"
+                alt=""
+              />
+              <div class="content">
+                <h4>Marketing strategy</h4>
+                <p class="dark-p">
+                  Trying to solve all your IT challenges internally can become
+                  costly.
+                </p>
+              </div>
+            </div>
+            <div class="small-icon-inner">
+              <img
+                src="https://img.icons8.com/?size=100&id=HiUfpoBKeNGy&format=png&color=03717b"
+                alt=""
+              />
+              <div class="content">
+                <h4>Customer relationship</h4>
+                <p class="dark-p">
+                  Enhance your marketing performance the moment so blinded
+                  offers.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="section-3_right">
+          <img src="images/banner1.jpg" alt="" />
+        </div>
+      </div>
+      <div class="counter-section inner-wrapper">
+        <h4>We are happy for our achievement</h4>
+        <div class="counter-container">
+          <div class="counter">
+            <i></i>
+            <div class="count-num">
+              <h3>85%</h3>
+              <h6>Success rat</h6>
+            </div>
+          </div>
+          <div class="counter">
+            <i></i>
+            <div class="count-num">
+              <h3>12K</h3>
+              <h6>Completed Project</h6>
+            </div>
+          </div>
+          <div class="counter">
+            <i></i>
+            <div class="count-num">
+              <h3>14K</h3>
+              <h6>Satisfied Clients</h6>
+            </div>
+          </div>
+          <div class="counter">
+            <i></i>
+            <div class="count-num">
+              <h3>68</h3>
+              <h6>Team members</h6>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="section-9--reviews">
+        <img class="slide-img" src="images/slider-shape1.png" alt="" />
+        <div class="section-9--inner inner-wrapper">
+          <div class="sectino-9-left"></div>
+          <div class="sectino-9-right">
+            <h4 class="blue-h4">Client Reviews</h4>
+            <h2>What our client say</h2>
+            <div class="reviews--container swiper">
+              <div class="review-inner swiper-wrapper">
+                <div class="review swiper-slide">
+                  <?xml version="1.0"?><svg
+                    viewBox="0 0 24 24"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <g>
+                      <path d="M0 0h24v24H0z" fill="none" />
+                      <path
+                        d="M19.417 6.679C20.447 7.773 21 9 21 10.989c0 3.5-2.457 6.637-6.03 8.188l-.893-1.378c3.335-1.804 3.987-4.145 4.247-5.621-.537.278-1.24.375-1.929.311-1.804-.167-3.226-1.648-3.226-3.489a3.5 3.5 0 0 1 3.5-3.5c1.073 0 2.099.49 2.748 1.179zm-10 0C10.447 7.773 11 9 11 10.989c0 3.5-2.457 6.637-6.03 8.188l-.893-1.378c3.335-1.804 3.987-4.145 4.247-5.621-.537.278-1.24.375-1.929.311C4.591 12.322 3.17 10.841 3.17 9a3.5 3.5 0 0 1 3.5-3.5c1.073 0 2.099.49 2.748 1.179z"
+                      />
+                    </g>
+                  </svg>
+                  <div class="review-description">
+                    <p>
+                      On the other hand we denounce with righteous indignation &
+                      and dislike men who are so beguiled and demoralized bite
+                      the finan charms of pleasure of the moment so blinded to
+                      desire provenance of a digital assetproven
+                    </p>
+                  </div>
+                  <div class="review-author">
+                    <img src="images/author1-105x90.jpg" alt="" />
+                    <div class="author-info">
+                      <h3>Nicolax Poranix</h3>
+                      <h4>Leadership Group</h4>
+                    </div>
+                  </div>
+                </div>
+                <div class="review swiper-slide">
+                  <?xml version="1.0"?><svg
+                    viewBox="0 0 24 24"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <g>
+                      <path d="M0 0h24v24H0z" fill="none" />
+                      <path
+                        d="M19.417 6.679C20.447 7.773 21 9 21 10.989c0 3.5-2.457 6.637-6.03 8.188l-.893-1.378c3.335-1.804 3.987-4.145 4.247-5.621-.537.278-1.24.375-1.929.311-1.804-.167-3.226-1.648-3.226-3.489a3.5 3.5 0 0 1 3.5-3.5c1.073 0 2.099.49 2.748 1.179zm-10 0C10.447 7.773 11 9 11 10.989c0 3.5-2.457 6.637-6.03 8.188l-.893-1.378c3.335-1.804 3.987-4.145 4.247-5.621-.537.278-1.24.375-1.929.311C4.591 12.322 3.17 10.841 3.17 9a3.5 3.5 0 0 1 3.5-3.5c1.073 0 2.099.49 2.748 1.179z"
+                      />
+                    </g>
+                  </svg>
+                  <div class="review-description">
+                    <p>
+                      On the other hand we denounce with righteous indignation &
+                      and dislike men who are so beguiled and demoralized bite
+                      the finan charms of pleasure of the moment so blinded to
+                      desire provenance of a digital assetproven
+                    </p>
+                  </div>
+                  <div class="review-author">
+                    <img src="images/author1-105x90.jpg" alt="" />
+                    <div class="author-info">
+                      <h3>Nicolax Poranix</h3>
+                      <h4>Leadership Group</h4>
+                    </div>
+                  </div>
+                </div>
+                <div class="review swiper-slide">
+                  <?xml version="1.0"?><svg
+                    viewBox="0 0 24 24"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <g>
+                      <path d="M0 0h24v24H0z" fill="none" />
+                      <path
+                        d="M19.417 6.679C20.447 7.773 21 9 21 10.989c0 3.5-2.457 6.637-6.03 8.188l-.893-1.378c3.335-1.804 3.987-4.145 4.247-5.621-.537.278-1.24.375-1.929.311-1.804-.167-3.226-1.648-3.226-3.489a3.5 3.5 0 0 1 3.5-3.5c1.073 0 2.099.49 2.748 1.179zm-10 0C10.447 7.773 11 9 11 10.989c0 3.5-2.457 6.637-6.03 8.188l-.893-1.378c3.335-1.804 3.987-4.145 4.247-5.621-.537.278-1.24.375-1.929.311C4.591 12.322 3.17 10.841 3.17 9a3.5 3.5 0 0 1 3.5-3.5c1.073 0 2.099.49 2.748 1.179z"
+                      />
+                    </g>
+                  </svg>
+                  <div class="review-description">
+                    <p>
+                      On the other hand we denounce with righteous indignation &
+                      and dislike men who are so beguiled and demoralized bite
+                      the finan charms of pleasure of the moment so blinded to
+                      desire provenance of a digital assetproven
+                    </p>
+                  </div>
+                  <div class="review-author">
+                    <img src="images/author1-105x90.jpg" alt="" />
+                    <div class="author-info">
+                      <h3>Nicolax Poranix</h3>
+                      <h4>Leadership Group</h4>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <button class="swiper-pagination"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="logo-section inner-wrapper">
+        <img
+          src="https://demo.casethemes.net/consultio-fintech/wp-content/uploads/2023/02/client-01.png"
+          alt=""
+        />
+        <img
+          src="https://demo.casethemes.net/consultio-fintech/wp-content/uploads/2023/02/client-02.png"
+          alt=""
+        />
+        <img
+          src="https://demo.casethemes.net/consultio-fintech/wp-content/uploads/2023/02/client-03.png"
+          alt=""
+        />
+        <img
+          src="https://demo.casethemes.net/consultio-fintech/wp-content/uploads/2023/02/client-04.png"
+          alt=""
+        />
+      </div>
+    </div>
+    <div class="footer">
+      <div class="footer-end inner-wrapper">
+        <div class="footer-logo">
+          <img src="images/logo-footer-1.png" alt="" />
+          <ul>
+            <li>
+              <?xml version="1.0"?><svg
+                height="48"
+                viewBox="0 0 48 48"
+                width="48"
+                xmlns="http://www.w3.org/2000/svg"
+                id="location"
+              >
+                <path
+                  d="M24 4c-7.73 0-14 6.27-14 14 0 10.5 14 26 14 26s14-15.5 14-26c0-7.73-6.27-14-14-14zm0 19c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5z"
+                />
+                <path d="M0 0h48v48h-48z" fill="none" />
+              </svg>
+              <p>30 Commercial Road Fratton, Australia</p>
+            </li>
+            <li>
+              <img src="images/352510_local_phone_icon.png" alt="" />
+              <p>1-888-452-1505</p>
+            </li>
+          </ul>
+          <div class="hours">
+            <h4 class="blue-h4">Open Hours</h4>
+            <p>Mon – Sat: 8 am – 5 pm, Sunday: CLOSED</p>
+          </div>
+        </div>
+        <div class="footer-nav-list">
+          <div class="nav-list">
+            <h3>
+              <span>Links</span>
+              <hr />
+            </h3>
+            <div class="list">
+              <ul>
+                <li>
+                  <img src="images/arrow-right.png" alt="" /><a href="#"
+                    >Home</a
+                  >
+                </li>
+                <li>
+                  <img src="images/arrow-right.png" alt="" /><a href="#"
+                    >Blog</a
+                  >
+                </li>
+                <li>
+                  <img src="images/arrow-right.png" alt="" /><a href="#"
+                    >Contact Us</a
+                  >
+                </li>
+                <li>
+                  <img src="images/arrow-right.png" alt="" /><a href="#"
+                    >About</a
+                  >
+                </li>
+              </ul>
+              <ul>
+                <li>
+                  <img src="images/arrow-right.png" alt="" /><a href="#"
+                    >Home</a
+                  >
+                </li>
+                <li>
+                  <img src="images/arrow-right.png" alt="" /><a href="#"
+                    >Blog</a
+                  >
+                </li>
+                <li>
+                  <img src="images/arrow-right.png" alt="" /><a href="#"
+                    >Contact Us</a
+                  >
+                </li>
+                <li>
+                  <img src="images/arrow-right.png" alt="" /><a href="#"
+                    >About</a
+                  >
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="newsletter">
+          <h3>
+            <span>Newsletter</span>
+            <hr />
+          </h3>
+          <div class="sending-box">
+            <p>Send us a newsletter to get update</p>
+            <div class="input">
+              <input type="text" placeholder="Your Mail Address" />
+              <div class="submit-btn">
+                <img src="images/icons8-paper-plane.png" alt="" />
+              </div>
+            </div>
+            <div class="social-icons">
+              <!-- <i></i>
+              <i></i>
+              <i></i>
+              <i></i> -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <footer>
+      <p>2025 © All rights reserved by CaseThemes</p>
+    </footer>
+  </body>
+</html>
